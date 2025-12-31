@@ -12,7 +12,6 @@
 </head>
 <body>
 
-    <!-- Audio Player (Hidden but controllable) -->
     <audio id="bg-music" loop>
         <source src="https://cdn.pixabay.com/download/audio/2022/05/27/audio_1808fbf07a.mp3?filename=lofi-study-112778.mp3" type="audio/mp3">
         Your browser does not support the audio element.
@@ -20,7 +19,6 @@
 
     <button id="music-toggle" class="floating-btn">🎵</button>
 
-    <!-- 1. Welcome Page -->
     <section id="welcome" class="full-screen">
         <div class="content">
             <div class="cats-container">
@@ -37,14 +35,11 @@
         </div>
     </section>
 
-    <!-- 2. Our Memories -->
     <section id="memories" class="content-section">
         <h2>Our Memories 📸</h2>
         <div class="timeline" id="memory-timeline">
-            <!-- Memories will be injected here via JS -->
         </div>
         
-        <!-- Add Memory Form (Hidden by default, simple toggle) -->
         <div class="add-memory-container">
             <button onclick="toggleAddMemory()" class="btn-small">＋ Add New Memory</button>
             <form id="add-memory-form" class="hidden" onsubmit="addMemory(event)">
@@ -63,7 +58,6 @@
         </div>
     </section>
 
-    <!-- 3. The Hard Times -->
     <section id="hard-times" class="full-screen rainy">
         <div class="rain-overlay"></div>
         <div class="content">
@@ -75,7 +69,6 @@
         </div>
     </section>
 
-    <!-- 4. Still Us -->
     <section id="healing" class="full-screen sunny">
         <div class="content">
             <div class="cats-cuddling">
@@ -90,7 +83,6 @@
         </div>
     </section>
 
-    <!-- 5. New Year Promise -->
     <section id="new-year" class="full-screen night">
         <div class="content">
             <div class="cats-holding-paws">
@@ -101,7 +93,6 @@
         </div>
     </section>
 
-    <!-- 6. Love Letter -->
     <section id="letter" class="content-section paper-bg">
         <h2>A Letter to my Mukuu 💌</h2>
         <div class="letter-content">
@@ -148,4 +139,5 @@
 
     <script src="script.js"></script>
 </body>
+
 </html>
