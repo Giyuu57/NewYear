@@ -1,4 +1,3 @@
-
 const defaultMemories = [
     {
         title: "The day we talked till morning 🐾",
@@ -20,7 +19,6 @@ const defaultMemories = [
     }
 ];
 
-// Initialize Memories
 function loadMemories() {
     const stored = localStorage.getItem('memories');
     const memories = stored ? JSON.parse(stored) : defaultMemories;
@@ -68,12 +66,10 @@ function toggleAddMemory() {
     form.classList.toggle('hidden');
 }
 
-// Scroll Helper
 function scrollToSection(id) {
     document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
 }
 
-// Typewriter Effect for New Year Promise
 const promiseText = "This year, we will heal together and will grow together, meraa pyaara bbu🫂.";
 let i = 0;
 const typeWriterElement = document.getElementById('typewriter-text');
@@ -86,7 +82,6 @@ function typeWriter() {
     }
 }
 
-// Intersection Observer to trigger Typewriter when visible
 const observer = new IntersectionObserver((entries) => {
     entries.forEach(entry => {
         if (entry.isIntersecting) {
@@ -98,7 +93,6 @@ const observer = new IntersectionObserver((entries) => {
 });
 observer.observe(document.getElementById('new-year'));
 
-// Fireworks Effect
 function launchFireworks() {
     const duration = 5 * 1000;
     const animationEnd = Date.now() + duration;
@@ -126,7 +120,6 @@ function launchFireworks() {
 }
 
 
-// Music Toggle
 const music = document.getElementById('bg-music');
 const toggleBtn = document.getElementById('music-toggle');
 let isPlaying = false;
@@ -142,7 +135,6 @@ toggleBtn.addEventListener('click', () => {
     isPlaying = !isPlaying;
 });
 
-// Auto start music on first user interaction (browser safe)
 document.addEventListener("click", () => {
     if (!isPlaying) {
         music.play().then(() => {
@@ -153,7 +145,6 @@ document.addEventListener("click", () => {
 }, { once: true });
 
 
-// Cute floating hearts effect 🐾❤️
 function createHeart() {
     const heart = document.createElement("div");
     heart.className = "floating-heart";
@@ -166,11 +157,9 @@ function createHeart() {
     setTimeout(() => heart.remove(), 5000);
 }
 
-// Launch hearts every 600ms
 setInterval(createHeart, 600);
 
 
-// Welcome animation when page loads
 window.onload = () => {
     loadMemories();
     launchFireworks();
@@ -179,3 +168,4 @@ window.onload = () => {
         document.body.classList.add("loaded");
     }, 500);
 };
+
