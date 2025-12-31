@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Little World 🐱💕</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Architects+Daughter&family=Quicksand:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+
+    <!-- Audio Player (Hidden but controllable) -->
+    <audio id="bg-music" loop>
+        <source src="https://cdn.pixabay.com/download/audio/2022/05/27/audio_1808fbf07a.mp3?filename=lofi-study-112778.mp3" type="audio/mp3">
+        Your browser does not support the audio element.
+    </audio>
+
+    <button id="music-toggle" class="floating-btn">🎵</button>
+
+    <!-- 1. Welcome Page -->
+    <section id="welcome" class="full-screen">
+        <div class="content">
+            <div class="cats-container">
+                <div class="cat walking-right">🐈</div>
+                <div class="heart-pulse">💗</div>
+                <div class="cat walking-left">🐈‍⬛</div>
+            </div>
+            <h1>Welcome to our little world…</h1>
+            <p>Where every memory lives forever 💕</p>
+            <div class="buttons">
+                <button onclick="scrollToSection('memories')" class="btn-primary">Enter Our Story</button>
+                <button onclick="scrollToSection('new-year')" class="btn-secondary">Start New Year With Us 🎆</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. Our Memories -->
+    <section id="memories" class="content-section">
+        <h2>Our Memories 📸</h2>
+        <div class="timeline" id="memory-timeline">
+            <!-- Memories will be injected here via JS -->
+        </div>
+        
+        <!-- Add Memory Form (Hidden by default, simple toggle) -->
+        <div class="add-memory-container">
+            <button onclick="toggleAddMemory()" class="btn-small">＋ Add New Memory</button>
+            <form id="add-memory-form" class="hidden" onsubmit="addMemory(event)">
+                <input type="text" id="mem-title" placeholder="Title (e.g., Coffee Date)" required>
+                <input type="text" id="mem-date" placeholder="Date (e.g., Summer 2023)" required>
+                <textarea id="mem-desc" placeholder="What happened?" required></textarea>
+                <select id="mem-sticker">
+                    <option value="🐱">🐱 Cat</option>
+                    <option value="❤️">❤️ Heart</option>
+                    <option value="😂">😂 Laugh</option>
+                    <option value="🌟">🌟 Star</option>
+                    <option value="🫂">🫂 Cutiee</option>
+                </select>
+                <button type="submit" class="btn-primary">Save Memory</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- 3. The Hard Times -->
+    <section id="hard-times" class="full-screen rainy">
+        <div class="rain-overlay"></div>
+        <div class="content">
+            <div class="sad-cat">😿🫂</div>
+            <blockquote>
+                “We cried... We fought... We almost gave up…<br>
+                But we will heal ourselves and be there for each other, meraa pyaara bbu🫂💝”
+            </blockquote>
+        </div>
+    </section>
+
+    <!-- 4. Still Us -->
+    <section id="healing" class="full-screen sunny">
+        <div class="content">
+            <div class="cats-cuddling">
+                <span>🐈</span><span>💞</span><span>🐈‍⬛</span>
+            </div>
+            <h2>Still Us...</h2>
+            <div class="messages">
+                <p class="fade-in">Kuchh bhi ho bbu will fight for it and fix it.💝</p>
+                <p class="fade-in delay-1">Will understand each other, we care for each other bby🫂💓</p>
+                <p class="fade-in delay-2">Healing together, stronger every day.✨</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. New Year Promise -->
+    <section id="new-year" class="full-screen night">
+        <div class="content">
+            <div class="cats-holding-paws">
+                🐈🐾🐈‍⬛
+            </div>
+            <h2 id="typewriter-text"></h2>
+            <button onclick="launchFireworks()" class="btn-glow">LET'S CELEBRATE bby💝</button>
+        </div>
+    </section>
+
+    <!-- 6. Love Letter -->
+    <section id="letter" class="content-section paper-bg">
+        <h2>A Letter to my Mukuu 💌</h2>
+        <div class="letter-content">
+            <p>My Pyaari viyuu,</p>
+            <p>
+                Looking back at everything we've been through, I realize that every happy moment was a gift, and every hard moment was a lesson. 
+                Thank you for not giving up on us. Thank you for being my person. meraa pyaara bbu.
+            </p>
+            <P> 
+                As we turn the page to a new year, I want you to know that my heart is full of hope and excitement for all the adventures that lie ahead of us. 
+                With you by my side, I know we can face anything that comes our way.
+            </P>
+            <p>
+                I promise to be more patient, more understanding, and more loving. I promise to cherish every moment we have together, 
+                whether it's a grand adventure or a quiet evening at home. You are my greatest joy, my truest friend, and my forever love.
+            </p>
+            <p>
+                As we step into this New Year, I promise to listen more, love harder, and cherish every single day with you.
+                You are my home, my safe place, and my greatest adventure and mera pyaara sa cutuuuu.
+            </p>
+            <p>
+                Kuchh bhi ho, I will always choose us. I will always fight for us. Because i love you more than words can express, and I am so grateful to have you in my life.
+            </p>
+            <p>
+                umm... I know sometimes I get a bit moody and stubborn, and for that, I'm really sorry. But please know that my love for you is endless, and I am committed to making our relationship stronger every day.
+                zyada nhi likhunga, bas itna hi ki I love you to the moon and back, and I can't wait to see what the future holds for us.
+                ye umm... aise zyada time nhi tha, toh jitna bhi tha utne mein bana diya...
+            </p>
+            <p>
+                At the end of the day, all I want is to make you happy and see you smile. Will heal together, grow together, and love each other more with each passing day. So be happy bbu sab kuchh theek krlenge. Meraa pyaara sa cutuuuu💝.
+                Chlo ab ek saal naya shuru krte hain, naye promises ke sath, naye dreams ke sath, aur naye adventures ke sath. Happieeeee New Year meraa pyaara bbu!🫂💓
+            </p>
+            <p>Forever yours,</p>
+            <p>Ur cutuu</p>
+        </div>
+        <div class="cat-footer">
+            🫂💓
+        </div>
+    </section>
+
+    <footer>
+        Made with ❤️ for You
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
