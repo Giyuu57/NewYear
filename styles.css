@@ -37,7 +37,6 @@ button:hover {
     transform: scale(1.05);
 }
 
-/* Utilities */
 .hidden { display: none; }
 .full-screen {
     min-height: 100vh;
@@ -49,7 +48,6 @@ button:hover {
     position: relative;
 }
 
-/* Buttons */
 .btn-primary {
     background: var(--accent-color);
     color: white;
@@ -92,7 +90,6 @@ button:hover {
     z-index: 1000;
 }
 
-/* Section 1: Welcome */
 #welcome {
     background: linear-gradient(180deg, #fff1f2 0%, #fdf2f8 100%);
 }
@@ -161,7 +158,6 @@ input, textarea, select {
     font-family: var(--font-body);
 }
 
-/* Section 3: Hard Times */
 #hard-times {
     background: #374151;
     color: white;
@@ -183,7 +179,6 @@ input, textarea, select {
 .sad-cat { font-size: 5rem; margin-bottom: 1rem; }
 blockquote { font-size: 1.5rem; font-style: italic; opacity: 0.9; }
 
-/* Section 4: Healing */
 #healing {
     background: linear-gradient(180deg, #eff6ff 0%, #f0f9ff 100%); /* Baby blue */
 }
@@ -197,7 +192,6 @@ blockquote { font-size: 1.5rem; font-style: italic; opacity: 0.9; }
 .delay-1 { animation-delay: 1s; }
 .delay-2 { animation-delay: 2s; }
 
-/* Section 5: New Year */
 #new-year {
     background: #1e1b4b; /* Deep indigo */
     color: #e0e7ff;
@@ -214,7 +208,6 @@ blockquote { font-size: 1.5rem; font-style: italic; opacity: 0.9; }
     animation: pulse 2s infinite;
 }
 
-/* Section 6: Letter */
 .paper-bg {
     background-color: #fefce8;
     background-image: radial-gradient(#f1f5f9 1px, transparent 1px);
@@ -230,7 +223,6 @@ blockquote { font-size: 1.5rem; font-style: italic; opacity: 0.9; }
     margin-top: 2rem;
     text-align: left;
 }
-/* Floating Hearts Animation */
 .floating-heart {
     position: fixed;
     bottom: -40px;
@@ -260,7 +252,6 @@ footer {
     font-size: 0.9rem;
 }
 
-/* Animations */
 @keyframes bounce {
     from { transform: translateY(0); }
     to { transform: translateY(-10px); }
@@ -282,9 +273,9 @@ footer {
     100% { transform: translateY(0); }
 }
 
-/* Media Queries */
 @media (max-width: 600px) {
     .cats-container { font-size: 3rem; }
     h1 { font-size: 1.8rem; }
     .timeline { gap: 1rem; }
+
 }
